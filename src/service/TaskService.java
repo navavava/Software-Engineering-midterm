@@ -1,30 +1,33 @@
 package service;
 
 import model.*;
+import repository.ListRepository;
 import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.List;
 
 public class TaskService {
-    private final ListService lists;
-    private int nextId = 1;
+    private final AuthService auth;
+    private final ListRepository lists;
 
-    public TaskService(ListService lists) {
+    public TaskService(AuthService auth, ListRepository lists) {
+        this.auth = auth;
         this.lists = lists;
     }
 
+    private TodoList owned(int listId) {
+        return lists.findList(auth.currentUser().getId(), listId)
+                .orElseThrow(() -> new IllegalArgumentException("مورد یافت نشد"));
+    }
+
     public List<Task> all(int listId) {
-        return lists.get(listId).getTasks();
+        return owned(listId).getTasks();
     }
 
     private TodoList containing(int id) {
-        for (TodoList list : lists.mine()) {
-            for (Task task : list.getTasks()) {
-                if (task.getId() == id) return list;
-            }
-        }
-        throw new IllegalArgumentException("مورد یافت نشد");
+        return lists.findByTask(auth.currentUser().getId(), id)
+                .orElseThrow(() -> new IllegalArgumentException("مورد یافت نشد"));
     }
 
     public Task get(int id) {
@@ -39,10 +42,11 @@ public class TaskService {
     }
 
     public int add(int listId, TaskDetails details) {
-        TodoList list = lists.get(listId);
+        TodoList list = owned(listId);
         checkDate(details.deadline());
-        list.addTask(new Task(nextId, details));
-        return nextId++;
+        int id = lists.nextTaskId();
+        list.addTask(new Task(id, details));
+        return id;
     }
 
     public void edit(int id, TaskDetails details) {
@@ -68,7 +72,7 @@ public class TaskService {
     public List<OverdueTask> overdue() {
         LocalDate today = LocalDate.now();
         List<OverdueTask> result = new ArrayList<>();
-        for (TodoList list : lists.mine()) {
+        for (TodoList list : lists.findByOwner(auth.currentUser().getId())) {
             for (Task task : list.getTasks()) {
                 if (task.isOverdue(today)) {
                     result.add(new OverdueTask(list.getName(), task));

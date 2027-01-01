@@ -1,23 +1,26 @@
 package service;
 
 import model.User;
-import java.util.ArrayList;
-import java.util.List;
+import repository.UserRepository;
 
 public class AuthService {
-    private final List<User> users = new ArrayList<>();
+    private final UserRepository users;
     private User current;
+
+    public AuthService(UserRepository users) {
+        this.users = users;
+    }
 
     public void register(String username, String password) {
         String name = username == null ? "" : username.strip();
-        if (find(name) != null) {
+        if (users.findByName(name).isPresent()) {
             throw new IllegalArgumentException("Username taken.");
         }
-        users.add(new User(users.size() + 1, name, password));
+        users.add(new User(users.nextId(), name, password));
     }
 
     public void login(String username, String password) {
-        User user = find(username == null ? "" : username.strip());
+        User user = users.findByName(username == null ? "" : username.strip()).orElse(null);
         if (user == null || !user.checkPassword(password)) {
             throw new IllegalArgumentException("Invalid credentials.");
         }
@@ -35,12 +38,5 @@ public class AuthService {
 
     public void logout() {
         current = null;
-    }
-
-    private User find(String name) {
-        for (User user : users) {
-            if (user.getUsername().equals(name)) return user;
-        }
-        return null;
     }
 }
