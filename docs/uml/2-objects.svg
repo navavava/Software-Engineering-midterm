@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1060" width="1500" height="1060" font-family="Arial, sans-serif" style="white-space:pre">
+<defs>
+<marker id="arrow" orient="auto" markerWidth="11" markerHeight="11" refX="10" refY="5"><path d="M1 1L10 5L1 9" stroke="#213747" fill="none"/></marker>
+<marker id="implements" orient="auto" markerWidth="14" markerHeight="14" refX="13" refY="6"><path d="M1 1L13 6L1 11Z" stroke="#213747" fill="white"/></marker>
+<marker id="diamond" orient="auto" markerWidth="16" markerHeight="12" refX="0" refY="5"><path d="M0 5L7 1L14 5L7 9Z" fill="#213747"/></marker>
+</defs><rect width="1500" height="1060" fill="white"/>
+<text x="46" y="57" fill="#173249" font-weight="700" font-size="33" text-anchor="start" text-decoration="none">Object diagram    /    A user with two lists</text>
+<text x="1455" y="55" fill="#173249" font-weight="400" font-size="20" text-anchor="end" text-decoration="none">To-do list    /    UML 2</text>
+<path d="M45 86H1455" stroke="#213747" stroke-width="2" fill="none"/>
+<rect x="568" y="132" width="364" height="139" rx="0" fill="white" stroke="#446275" stroke-width="1.6"/>
+<rect x="568" y="132" width="364" height="43" rx="0" fill="#e8f1f7" stroke="#446275" stroke-width="1.6"/>
+<text x="750.0" y="161" fill="#173249" font-weight="700" font-size="20" text-anchor="middle" text-decoration="underline">nava : User</text>
+<text x="582" y="202" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">id = 1</text>
+<text x="582" y="231" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">username = &quot;Nava&quot;</text>
+<text x="582" y="260" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">passwordHash = hash1</text>
+<rect x="1065" y="132" width="370" height="110" rx="0" fill="white" stroke="#446275" stroke-width="1.6"/>
+<rect x="1065" y="132" width="370" height="43" rx="0" fill="#e8f1f7" stroke="#446275" stroke-width="1.6"/>
+<text x="1250.0" y="161" fill="#173249" font-weight="700" font-size="20" text-anchor="middle" text-decoration="underline">hash1 : PasswordHash</text>
+<text x="1079" y="202" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">salt = [hidden]</text>
+<text x="1079" y="231" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">digest = [hidden]</text>
+<path d="M932 203H1065" stroke="#213747" stroke-width="2" fill="none"/>
+<rect x="150" y="378" width="390" height="168" rx="0" fill="white" stroke="#446275" stroke-width="1.6"/>
+<rect x="150" y="378" width="390" height="43" rx="0" fill="#e8f1f7" stroke="#446275" stroke-width="1.6"/>
+<text x="345.0" y="407" fill="#173249" font-weight="700" font-size="20" text-anchor="middle" text-decoration="underline">study : TodoList</text>
+<text x="164" y="448" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">id = 1</text>
+<text x="164" y="477" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">ownerId = 1</text>
+<text x="164" y="506" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">name = &quot;Study&quot;</text>
+<text x="164" y="535" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">tasks = [notes, slides]</text>
+<rect x="960" y="378" width="390" height="168" rx="0" fill="white" stroke="#446275" stroke-width="1.6"/>
+<rect x="960" y="378" width="390" height="43" rx="0" fill="#e8f1f7" stroke="#446275" stroke-width="1.6"/>
+<text x="1155.0" y="407" fill="#173249" font-weight="700" font-size="20" text-anchor="middle" text-decoration="underline">home : TodoList</text>
+<text x="974" y="448" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">id = 2</text>
+<text x="974" y="477" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">ownerId = 1</text>
+<text x="974" y="506" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">name = &quot;Home&quot;</text>
+<text x="974" y="535" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">tasks = []</text>
+<path d="M750 271V320H345V378" stroke="#213747" stroke-width="2" fill="none"/>
+<path d="M750 320H1155V378" stroke="#213747" stroke-width="2" fill="none"/>
+<rect x="50" y="648" width="390" height="110" rx="0" fill="white" stroke="#446275" stroke-width="1.6"/>
+<rect x="50" y="648" width="390" height="43" rx="0" fill="#e8f1f7" stroke="#446275" stroke-width="1.6"/>
+<text x="245.0" y="677" fill="#173249" font-weight="700" font-size="20" text-anchor="middle" text-decoration="underline">notes : Task</text>
+<text x="64" y="718" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">id = 1</text>
+<text x="64" y="747" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">status = DONE</text>
+<rect x="50" y="850" width="390" height="139" rx="0" fill="white" stroke="#446275" stroke-width="1.6"/>
+<rect x="50" y="850" width="390" height="43" rx="0" fill="#e8f1f7" stroke="#446275" stroke-width="1.6"/>
+<text x="245.0" y="879" fill="#173249" font-weight="700" font-size="20" text-anchor="middle" text-decoration="underline">a : TaskDetails</text>
+<text x="64" y="920" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">title = &quot;Read notes&quot;</text>
+<text x="64" y="949" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">priority = LOW</text>
+<text x="64" y="978" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">deadline = null</text>
+<path d="M345 546V595H245V648" stroke="#213747" stroke-width="2" fill="none"/>
+<path d="M245 758V850" stroke="#213747" stroke-width="2" fill="none"/>
+<rect x="545" y="648" width="390" height="110" rx="0" fill="white" stroke="#446275" stroke-width="1.6"/>
+<rect x="545" y="648" width="390" height="43" rx="0" fill="#e8f1f7" stroke="#446275" stroke-width="1.6"/>
+<text x="740.0" y="677" fill="#173249" font-weight="700" font-size="20" text-anchor="middle" text-decoration="underline">slides : Task</text>
+<text x="559" y="718" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">id = 2</text>
+<text x="559" y="747" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">status = UNFINISHED</text>
+<rect x="545" y="850" width="390" height="139" rx="0" fill="white" stroke="#446275" stroke-width="1.6"/>
+<rect x="545" y="850" width="390" height="43" rx="0" fill="#e8f1f7" stroke="#446275" stroke-width="1.6"/>
+<text x="740.0" y="879" fill="#173249" font-weight="700" font-size="20" text-anchor="middle" text-decoration="underline">b : TaskDetails</text>
+<text x="559" y="920" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">title = &quot;Review slides&quot;</text>
+<text x="559" y="949" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">priority = HIGH</text>
+<text x="559" y="978" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">deadline = 2027-01-02</text>
+<path d="M345 546V595H740V648" stroke="#213747" stroke-width="2" fill="none"/>
+<path d="M740 758V850" stroke="#213747" stroke-width="2" fill="none"/>
+<text x="1155" y="640" fill="#173249" font-weight="700" font-size="20" text-anchor="middle" text-decoration="none">Study has one unfinished task.</text>
+<text x="1155" y="688" fill="#173249" font-weight="400" font-size="19" text-anchor="middle" text-decoration="none">Home is empty and can be deleted.</text>
+</svg>
