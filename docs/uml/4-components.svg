@@ -7,57 +7,66 @@
 <text x="46" y="57" fill="#173249" font-weight="700" font-size="33" text-anchor="start" text-decoration="none">Component diagram</text>
 <text x="1455" y="55" fill="#173249" font-weight="400" font-size="20" text-anchor="end" text-decoration="none">To-do list    /    UML 4</text>
 <path d="M45 86H1455" stroke="#213747" stroke-width="2" fill="none"/>
-<rect x="125" y="138" width="440" height="134" rx="0" fill="#e8f1f7" stroke="#446275" stroke-width="1.6"/>
-<rect x="515" y="153" width="30" height="40" rx="0" fill="white" stroke="#446275" stroke-width="1.6"/>
-<rect x="507" y="159" width="17" height="9" rx="0" fill="white" stroke="#446275" stroke-width="1.6"/>
-<rect x="507" y="178" width="17" height="9" rx="0" fill="white" stroke="#446275" stroke-width="1.6"/>
-<text x="345" y="190" fill="#173249" font-weight="700" font-size="23" text-anchor="middle" text-decoration="none">Command line</text>
-<text x="345" y="234" fill="#173249" font-weight="400" font-size="18" text-anchor="middle" text-decoration="none">TodoCli</text>
-<rect x="125" y="390" width="440" height="134" rx="0" fill="#e8f1f7" stroke="#446275" stroke-width="1.6"/>
-<rect x="515" y="405" width="30" height="40" rx="0" fill="white" stroke="#446275" stroke-width="1.6"/>
-<rect x="507" y="411" width="17" height="9" rx="0" fill="white" stroke="#446275" stroke-width="1.6"/>
-<rect x="507" y="430" width="17" height="9" rx="0" fill="white" stroke="#446275" stroke-width="1.6"/>
-<text x="345" y="442" fill="#173249" font-weight="700" font-size="23" text-anchor="middle" text-decoration="none">Services</text>
-<text x="345" y="486" fill="#173249" font-weight="400" font-size="18" text-anchor="middle" text-decoration="none">AuthService, ListService, TaskService</text>
-<rect x="920" y="390" width="440" height="134" rx="0" fill="#e8f1f7" stroke="#446275" stroke-width="1.6"/>
-<rect x="1310" y="405" width="30" height="40" rx="0" fill="white" stroke="#446275" stroke-width="1.6"/>
-<rect x="1302" y="411" width="17" height="9" rx="0" fill="white" stroke="#446275" stroke-width="1.6"/>
-<rect x="1302" y="430" width="17" height="9" rx="0" fill="white" stroke="#446275" stroke-width="1.6"/>
-<text x="1140" y="442" fill="#173249" font-weight="700" font-size="23" text-anchor="middle" text-decoration="none">Domain</text>
-<text x="1140" y="486" fill="#173249" font-weight="400" font-size="18" text-anchor="middle" text-decoration="none">User, TodoList, Task and value objects</text>
-<rect x="125" y="638" width="440" height="134" rx="0" fill="#e8f1f7" stroke="#446275" stroke-width="1.6"/>
-<rect x="515" y="653" width="30" height="40" rx="0" fill="white" stroke="#446275" stroke-width="1.6"/>
-<rect x="507" y="659" width="17" height="9" rx="0" fill="white" stroke="#446275" stroke-width="1.6"/>
-<rect x="507" y="678" width="17" height="9" rx="0" fill="white" stroke="#446275" stroke-width="1.6"/>
-<text x="345" y="690" fill="#173249" font-weight="700" font-size="23" text-anchor="middle" text-decoration="none">Repository interfaces</text>
-<text x="345" y="734" fill="#173249" font-weight="400" font-size="18" text-anchor="middle" text-decoration="none">UserRepository, ListRepository</text>
-<rect x="920" y="638" width="440" height="134" rx="0" fill="#e8f1f7" stroke="#446275" stroke-width="1.6"/>
-<rect x="1310" y="653" width="30" height="40" rx="0" fill="white" stroke="#446275" stroke-width="1.6"/>
-<rect x="1302" y="659" width="17" height="9" rx="0" fill="white" stroke="#446275" stroke-width="1.6"/>
-<rect x="1302" y="678" width="17" height="9" rx="0" fill="white" stroke="#446275" stroke-width="1.6"/>
-<text x="1140" y="690" fill="#173249" font-weight="700" font-size="23" text-anchor="middle" text-decoration="none">In-memory storage</text>
-<text x="1140" y="734" fill="#173249" font-weight="400" font-size="18" text-anchor="middle" text-decoration="none">InMemoryUserRepository, InMemoryListRepository</text>
-<rect x="920" y="138" width="440" height="134" rx="0" fill="#e8f1f7" stroke="#446275" stroke-width="1.6"/>
-<rect x="1310" y="153" width="30" height="40" rx="0" fill="white" stroke="#446275" stroke-width="1.6"/>
-<rect x="1302" y="159" width="17" height="9" rx="0" fill="white" stroke="#446275" stroke-width="1.6"/>
-<rect x="1302" y="178" width="17" height="9" rx="0" fill="white" stroke="#446275" stroke-width="1.6"/>
-<text x="1140" y="190" fill="#173249" font-weight="700" font-size="23" text-anchor="middle" text-decoration="none">Startup</text>
-<text x="1140" y="234" fill="#173249" font-weight="400" font-size="18" text-anchor="middle" text-decoration="none">Main</text>
-<path d="M345 272V390" stroke="#213747" stroke-width="2" fill="none" marker-end="url(#arrow)" stroke-dasharray="10 6"/>
-<path d="M345 524V638" stroke="#213747" stroke-width="2" fill="none" marker-end="url(#arrow)" stroke-dasharray="10 6"/>
-<path d="M565 458H920" stroke="#213747" stroke-width="2" fill="none" marker-end="url(#arrow)" stroke-dasharray="10 6"/>
-<path d="M920 202H565" stroke="#213747" stroke-width="2" fill="none" marker-end="url(#arrow)" stroke-dasharray="10 6"/>
-<path d="M1140 638V524" stroke="#213747" stroke-width="2" fill="none" marker-end="url(#arrow)" stroke-dasharray="10 6"/>
-<path d="M920 703H565" stroke="#213747" stroke-width="2" fill="none" marker-end="url(#implements)" stroke-dasharray="10 6"/>
-<path d="M1140 272V320H750V398H565" stroke="#213747" stroke-width="2" fill="none" marker-end="url(#arrow)" stroke-dasharray="10 6"/>
-<path d="M1360 202H1420V702H1360" stroke="#213747" stroke-width="2" fill="none" marker-end="url(#arrow)" stroke-dasharray="10 6"/>
-<path d="M565 238H640V364H1030V390" stroke="#213747" stroke-width="2" fill="none" marker-end="url(#arrow)" stroke-dasharray="10 6"/>
-<text x="445" y="337" fill="#173249" font-weight="400" font-size="19" text-anchor="middle" text-decoration="none">calls</text>
-<text x="437" y="588" fill="#173249" font-weight="400" font-size="19" text-anchor="middle" text-decoration="none">depends on</text>
-<text x="751" y="678" fill="#173249" font-weight="400" font-size="19" text-anchor="middle" text-decoration="none">implements</text>
-<text x="1215" y="590" fill="#173249" font-weight="400" font-size="19" text-anchor="middle" text-decoration="none">stores</text>
-<text x="765" y="182" fill="#173249" font-weight="400" font-size="19" text-anchor="middle" text-decoration="none">creates</text>
-<text x="1146" y="345" fill="#173249" font-weight="400" font-size="19" text-anchor="middle" text-decoration="none">reads model values</text>
-<text x="750" y="887" fill="#173249" font-weight="700" font-size="23" text-anchor="middle" text-decoration="none">Startup injects repository implementations into the services.</text>
-<text x="750" y="940" fill="#173249" font-weight="400" font-size="21" text-anchor="middle" text-decoration="none">The CLI obtains data through service calls. Each list holds its own tasks.</text>
+<rect x="425.0" y="130" width="650" height="160" rx="0" fill="#e8f1f7" stroke="#446275" stroke-width="1.6"/>
+<rect x="1029.0" y="144" width="26" height="35" rx="0" fill="white" stroke="#446275" stroke-width="1.6"/>
+<rect x="1022.0" y="150" width="15" height="8" rx="0" fill="white" stroke="#446275" stroke-width="1.6"/>
+<rect x="1022.0" y="166" width="15" height="8" rx="0" fill="white" stroke="#446275" stroke-width="1.6"/>
+<text x="750" y="190" fill="#173249" font-weight="700" font-size="21" text-anchor="middle" text-decoration="none">Startup</text>
+<text x="750" y="228" fill="#173249" font-weight="400" font-size="18" text-anchor="middle" text-decoration="none">Main</text>
+<text x="750" y="254" fill="#173249" font-weight="400" font-size="18" text-anchor="middle" text-decoration="none">Creates the CLI, services and in-memory repositories</text>
+<rect x="46.0" y="450" width="280" height="160" rx="0" fill="#e8f1f7" stroke="#446275" stroke-width="1.6"/>
+<rect x="280.0" y="464" width="26" height="35" rx="0" fill="white" stroke="#446275" stroke-width="1.6"/>
+<rect x="273.0" y="470" width="15" height="8" rx="0" fill="white" stroke="#446275" stroke-width="1.6"/>
+<rect x="273.0" y="486" width="15" height="8" rx="0" fill="white" stroke="#446275" stroke-width="1.6"/>
+<text x="186" y="510" fill="#173249" font-weight="700" font-size="21" text-anchor="middle" text-decoration="none">Command line</text>
+<text x="186" y="548" fill="#173249" font-weight="400" font-size="18" text-anchor="middle" text-decoration="none">TodoCli</text>
+<rect x="359.0" y="450" width="282" height="160" rx="0" fill="#e8f1f7" stroke="#446275" stroke-width="1.6"/>
+<rect x="595.0" y="464" width="26" height="35" rx="0" fill="white" stroke="#446275" stroke-width="1.6"/>
+<rect x="588.0" y="470" width="15" height="8" rx="0" fill="white" stroke="#446275" stroke-width="1.6"/>
+<rect x="588.0" y="486" width="15" height="8" rx="0" fill="white" stroke="#446275" stroke-width="1.6"/>
+<text x="500" y="510" fill="#173249" font-weight="700" font-size="21" text-anchor="middle" text-decoration="none">Services</text>
+<text x="500" y="548" fill="#173249" font-weight="400" font-size="18" text-anchor="middle" text-decoration="none">AuthService, ListService</text>
+<text x="500" y="574" fill="#173249" font-weight="400" font-size="18" text-anchor="middle" text-decoration="none">TaskService</text>
+<rect x="718" y="430" width="298" height="87" rx="0" fill="#e2f4eb" stroke="#446275" stroke-width="1.6"/>
+<text x="867" y="462" fill="#173249" font-weight="400" font-size="18" text-anchor="middle" text-decoration="none">«interface»</text>
+<text x="867" y="493" fill="#173249" font-weight="700" font-size="21" text-anchor="middle" text-decoration="none">ListRepository</text>
+<rect x="718" y="544" width="298" height="87" rx="0" fill="#e2f4eb" stroke="#446275" stroke-width="1.6"/>
+<text x="867" y="576" fill="#173249" font-weight="400" font-size="18" text-anchor="middle" text-decoration="none">«interface»</text>
+<text x="867" y="607" fill="#173249" font-weight="700" font-size="21" text-anchor="middle" text-decoration="none">UserRepository</text>
+<rect x="1080.0" y="450" width="370" height="160" rx="0" fill="#e8f1f7" stroke="#446275" stroke-width="1.6"/>
+<rect x="1404.0" y="464" width="26" height="35" rx="0" fill="white" stroke="#446275" stroke-width="1.6"/>
+<rect x="1397.0" y="470" width="15" height="8" rx="0" fill="white" stroke="#446275" stroke-width="1.6"/>
+<rect x="1397.0" y="486" width="15" height="8" rx="0" fill="white" stroke="#446275" stroke-width="1.6"/>
+<text x="1265" y="510" fill="#173249" font-weight="700" font-size="21" text-anchor="middle" text-decoration="none">In-memory storage</text>
+<text x="1265" y="548" fill="#173249" font-weight="400" font-size="18" text-anchor="middle" text-decoration="none">InMemoryUserRepository</text>
+<text x="1265" y="574" fill="#173249" font-weight="400" font-size="18" text-anchor="middle" text-decoration="none">InMemoryListRepository</text>
+<rect x="425.0" y="810" width="650" height="160" rx="0" fill="#e8f1f7" stroke="#446275" stroke-width="1.6"/>
+<rect x="1029.0" y="824" width="26" height="35" rx="0" fill="white" stroke="#446275" stroke-width="1.6"/>
+<rect x="1022.0" y="830" width="15" height="8" rx="0" fill="white" stroke="#446275" stroke-width="1.6"/>
+<rect x="1022.0" y="846" width="15" height="8" rx="0" fill="white" stroke="#446275" stroke-width="1.6"/>
+<text x="750" y="870" fill="#173249" font-weight="700" font-size="21" text-anchor="middle" text-decoration="none">Domain</text>
+<text x="750" y="908" fill="#173249" font-weight="400" font-size="18" text-anchor="middle" text-decoration="none">User, PasswordHash, TodoList, Task</text>
+<text x="750" y="934" fill="#173249" font-weight="400" font-size="18" text-anchor="middle" text-decoration="none">TaskDetails, Priority, TaskStatus</text>
+<path d="M425 216H186V450" stroke="#213747" stroke-width="2" fill="none" marker-end="url(#arrow)" stroke-dasharray="10 6"/>
+<path d="M516 290V450" stroke="#213747" stroke-width="2" fill="none" marker-end="url(#arrow)" stroke-dasharray="10 6"/>
+<path d="M867 290V430" stroke="#213747" stroke-width="2" fill="none" marker-end="url(#arrow)" stroke-dasharray="10 6"/>
+<path d="M1075 216H1270V450" stroke="#213747" stroke-width="2" fill="none" marker-end="url(#arrow)" stroke-dasharray="10 6"/>
+<path d="M326 530H359" stroke="#213747" stroke-width="2" fill="none" marker-end="url(#arrow)" stroke-dasharray="10 6"/>
+<path d="M641 476H718" stroke="#213747" stroke-width="2" fill="none" marker-end="url(#arrow)" stroke-dasharray="10 6"/>
+<path d="M641 585H718" stroke="#213747" stroke-width="2" fill="none" marker-end="url(#arrow)" stroke-dasharray="10 6"/>
+<path d="M186 610V890H425" stroke="#213747" stroke-width="2" fill="none" marker-end="url(#arrow)" stroke-dasharray="10 6"/>
+<path d="M516 610V810" stroke="#213747" stroke-width="2" fill="none" marker-end="url(#arrow)" stroke-dasharray="10 6"/>
+<path d="M867 631V810" stroke="#213747" stroke-width="2" fill="none" marker-end="url(#arrow)" stroke-dasharray="10 6"/>
+<path d="M1016 503H1049V755H985V810" stroke="#213747" stroke-width="2" fill="none" marker-end="url(#arrow)" stroke-dasharray="10 6"/>
+<path d="M1270 610V890H1075" stroke="#213747" stroke-width="2" fill="none" marker-end="url(#arrow)" stroke-dasharray="10 6"/>
+<path d="M1080 476H1016" stroke="#213747" stroke-width="2" fill="none" marker-end="url(#implements)" stroke-dasharray="10 6"/>
+<path d="M1080 585H1016" stroke="#213747" stroke-width="2" fill="none" marker-end="url(#implements)" stroke-dasharray="10 6"/>
+<text x="200" y="378" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">creates</text>
+<text x="530" y="378" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">creates</text>
+<text x="891" y="378" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">uses ListRepository</text>
+<text x="1284" y="378" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">creates</text>
+<text x="200" y="717" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">displays</text>
+<text x="530" y="717" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">uses</text>
+<text x="881" y="717" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">uses model types</text>
+<text x="1284" y="717" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">stores</text>
 </svg>

@@ -16,8 +16,9 @@
 <text x="235" y="380" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">«execution environment»</text>
 <text x="235" y="417" fill="#173249" font-weight="700" font-size="24" text-anchor="start" text-decoration="none">JVM   /   Java 17 or newer</text>
 <rect x="314" y="510" width="800" height="258" rx="0" fill="#e8f1f7" stroke="#446275" stroke-width="1.6"/>
+<path d="M1040 530h33l17 17v46h-50ZM1073 530v17h17" stroke="#213747" stroke-width="2" fill="none"/>
 <text x="714" y="557" fill="#173249" font-weight="400" font-size="20" text-anchor="middle" text-decoration="none">«artifact»</text>
-<text x="714" y="606" fill="#173249" font-weight="700" font-size="26" text-anchor="middle" text-decoration="none">Compiled Java classes in out/</text>
+<text x="714" y="606" fill="#173249" font-weight="700" font-size="26" text-anchor="middle" text-decoration="none">out/Main.class and package .class files</text>
 <text x="714" y="660" fill="#173249" font-weight="400" font-size="19" text-anchor="middle" text-decoration="none">Main starts TodoCli and the services.</text>
 <text x="714" y="709" fill="#173249" font-weight="400" font-size="19" text-anchor="middle" text-decoration="none">Accounts, lists and tasks live in memory until the process exits.</text>
 </svg>

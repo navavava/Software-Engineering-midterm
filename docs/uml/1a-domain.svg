@@ -41,7 +41,7 @@
 <text x="1265.0" y="164" fill="#173249" font-weight="700" font-size="22" text-anchor="middle" text-decoration="none">Task</text>
 <text x="1078" y="207" fill="#173249" font-weight="400" font-size="19" text-anchor="start" text-decoration="none">− id: int</text>
 <text x="1078" y="233" fill="#173249" font-weight="400" font-size="19" text-anchor="start" text-decoration="none">− details: TaskDetails [1]</text>
-<text x="1078" y="259" fill="#173249" font-weight="400" font-size="19" text-anchor="start" text-decoration="none">− status: TaskStatus [1] = UNFINISHED</text>
+<text x="1078" y="259" fill="#173249" font-weight="400" font-size="19" text-anchor="start" text-decoration="none">− status: TaskStatus = UNFINISHED</text>
 <path d="M1064 271h402" stroke="#213747" stroke-width="2" fill="none"/>
 <text x="1078" y="299" fill="#173249" font-weight="400" font-size="19" text-anchor="start" text-decoration="none">+ Task(int, TaskDetails)</text>
 <text x="1078" y="325" fill="#173249" font-weight="400" font-size="19" text-anchor="start" text-decoration="none">+ getId(): int</text>
@@ -74,7 +74,7 @@
 <rect x="1064" y="619" width="402" height="46" rx="0" fill="#E1F3EC" stroke="#446275" stroke-width="1.6"/>
 <text x="1265.0" y="650" fill="#173249" font-weight="700" font-size="22" text-anchor="middle" text-decoration="none">«record» TaskDetails</text>
 <text x="1078" y="693" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">− title: String</text>
-<text x="1078" y="719" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">− priority: Priority [1]</text>
+<text x="1078" y="719" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">− priority: Priority</text>
 <text x="1078" y="745" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">− deadline: LocalDate [0..1]</text>
 <path d="M1064 757h402" stroke="#213747" stroke-width="2" fill="none"/>
 <text x="1078" y="785" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">+ TaskDetails(String, Priority, LocalDate)</text>
@@ -100,4 +100,18 @@
 <text x="38" y="955" fill="#173249" font-weight="400" font-size="19" text-anchor="start" text-decoration="none">[0..1]  optional value</text>
 <path d="M38 985H1462" stroke="#213747" stroke-width="2" fill="none"/>
 <text x="38" y="1024" fill="#173249" font-weight="400" font-size="19" text-anchor="start" text-decoration="none">A user can own zero or more lists. Each task belongs to one list. The filled diamond marks the whole in a composition.</text>
+<g id="task-status">
+<title>Each Task has one TaskStatus. Zero or more tasks can have the same status.</title>
+<path d="M1064 428H1005V675H946" fill="none" stroke="#213747" stroke-width="2"/>
+<text x="1038" y="414" font-size="20" fill="#135e54" font-weight="700" text-anchor="middle">0..*</text>
+<text x="963" y="662" font-size="20" fill="#135e54" font-weight="700" text-anchor="middle">1</text>
+<text x="989" y="571" text-anchor="end" font-size="19" fill="#173249">status</text>
+</g>
+<g id="details-priority">
+<title>Each TaskDetails has one Priority. Zero or more task details can have the same priority.</title>
+<path d="M1064 858H946" fill="none" stroke="#213747" stroke-width="2"/>
+<text x="1038" y="843" font-size="20" fill="#135e54" font-weight="700" text-anchor="middle">0..*</text>
+<text x="963" y="843" font-size="20" fill="#135e54" font-weight="700" text-anchor="middle">1</text>
+<text x="1005" y="890" text-anchor="middle" font-size="19" fill="#173249">priority</text>
+</g>
 </svg>
