@@ -2,6 +2,8 @@ package service;
 
 import model.*;
 import java.time.LocalDate;
+import java.util.ArrayList;
+import java.util.Comparator;
 import java.util.List;
 
 public class TaskService {
@@ -59,5 +61,22 @@ public class TaskService {
     public void delete(int id, boolean confirmed) {
         TodoList list = containing(id);
         if (confirmed) list.removeTask(id);
+    }
+
+    public record OverdueTask(String listName, Task task) {}
+
+    public List<OverdueTask> overdue() {
+        LocalDate today = LocalDate.now();
+        List<OverdueTask> result = new ArrayList<>();
+        for (TodoList list : lists.mine()) {
+            for (Task task : list.getTasks()) {
+                if (task.isOverdue(today)) {
+                    result.add(new OverdueTask(list.getName(), task));
+                }
+            }
+        }
+        result.sort(Comparator.comparing((OverdueTask row) -> row.task().getDetails().deadline())
+                .thenComparingInt(row -> row.task().getId()));
+        return result;
     }
 }
