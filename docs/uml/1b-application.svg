@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1060" width="1500" height="1060" font-family="Arial, sans-serif" style="white-space:pre">
+<defs>
+<marker id="arrow" orient="auto" markerWidth="11" markerHeight="11" refX="10" refY="5"><path d="M1 1L10 5L1 9" stroke="#213747" fill="none"/></marker>
+<marker id="implements" orient="auto" markerWidth="14" markerHeight="14" refX="13" refY="6"><path d="M1 1L13 6L1 11Z" stroke="#213747" fill="white"/></marker>
+<marker id="diamond" orient="auto" markerWidth="16" markerHeight="12" refX="0" refY="5"><path d="M0 5L7 1L14 5L7 9Z" fill="#213747"/></marker>
+</defs><rect width="1500" height="1060" fill="white"/>
+<text x="46" y="57" fill="#173249" font-weight="700" font-size="33" text-anchor="start" text-decoration="none">Class diagram    /    Application</text>
+<text x="1455" y="55" fill="#173249" font-weight="400" font-size="20" text-anchor="end" text-decoration="none">To-do list    /    UML 1b</text>
+<path d="M45 86H1455" stroke="#213747" stroke-width="2" fill="none"/>
+<rect x="589" y="110" width="322" height="103" rx="0" fill="white" stroke="#446275" stroke-width="1.6"/>
+<rect x="589" y="110" width="322" height="43" rx="0" fill="#e8f1f7" stroke="#446275" stroke-width="1.6"/>
+<text x="750.0" y="139" fill="#173249" font-weight="700" font-size="20" text-anchor="middle" text-decoration="none">Main</text>
+<path d="M589 162h322" stroke="#213747" stroke-width="2" fill="none"/>
+<text x="603" y="190" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">+ main(args: String[]): void</text>
+<rect x="560" y="278" width="380" height="132" rx="0" fill="white" stroke="#446275" stroke-width="1.6"/>
+<rect x="560" y="278" width="380" height="43" rx="0" fill="#e8f1f7" stroke="#446275" stroke-width="1.6"/>
+<text x="750.0" y="307" fill="#173249" font-weight="700" font-size="20" text-anchor="middle" text-decoration="none">TodoCli</text>
+<text x="574" y="348" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">− input: Scanner</text>
+<path d="M560 359h380" stroke="#213747" stroke-width="2" fill="none"/>
+<text x="574" y="387" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">+ run(): void</text>
+<path d="M750 213V278" stroke="#213747" stroke-width="2" fill="none" marker-end="url(#arrow)" stroke-dasharray="10 6"/>
+<path d="M560 338H230V481" stroke="#213747" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M750 410V481" stroke="#213747" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M940 338H1250V481" stroke="#213747" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<rect x="45" y="481" width="372" height="248" rx="0" fill="white" stroke="#446275" stroke-width="1.6"/>
+<rect x="45" y="481" width="372" height="43" rx="0" fill="#e8f1f7" stroke="#446275" stroke-width="1.6"/>
+<text x="231.0" y="510" fill="#173249" font-weight="700" font-size="20" text-anchor="middle" text-decoration="none">AuthService</text>
+<text x="59" y="551" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">− current: User [0..1]</text>
+<path d="M45 562h372" stroke="#213747" stroke-width="2" fill="none"/>
+<text x="59" y="590" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">+ register(String, String): void</text>
+<text x="59" y="619" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">+ login(String, String): void</text>
+<text x="59" y="648" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">+ logout(): void</text>
+<text x="59" y="677" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">+ loggedIn(): boolean</text>
+<text x="59" y="706" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">+ currentUser(): User</text>
+<rect x="545" y="481" width="410" height="190" rx="0" fill="white" stroke="#446275" stroke-width="1.6"/>
+<rect x="545" y="481" width="410" height="43" rx="0" fill="#e8f1f7" stroke="#446275" stroke-width="1.6"/>
+<text x="750.0" y="510" fill="#173249" font-weight="700" font-size="20" text-anchor="middle" text-decoration="none">ListService</text>
+<path d="M545 533h410" stroke="#213747" stroke-width="2" fill="none"/>
+<text x="559" y="561" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">+ create(String): int</text>
+<text x="559" y="590" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">+ mine(): List&lt;TodoList&gt;</text>
+<text x="559" y="619" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">+ get(int): TodoList</text>
+<text x="559" y="648" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">+ delete(int): void</text>
+<rect x="1065" y="481" width="390" height="277" rx="0" fill="white" stroke="#446275" stroke-width="1.6"/>
+<rect x="1065" y="481" width="390" height="43" rx="0" fill="#e8f1f7" stroke="#446275" stroke-width="1.6"/>
+<text x="1260.0" y="510" fill="#173249" font-weight="700" font-size="20" text-anchor="middle" text-decoration="none">TaskService</text>
+<path d="M1065 533h390" stroke="#213747" stroke-width="2" fill="none"/>
+<text x="1079" y="561" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">+ all(int): List&lt;Task&gt;</text>
+<text x="1079" y="590" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">+ get(int): Task</text>
+<text x="1079" y="619" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">+ add(int, TaskDetails): int</text>
+<text x="1079" y="648" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">+ edit(int, TaskDetails): void</text>
+<text x="1079" y="677" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">+ changeStatus(int, TaskStatus): void</text>
+<text x="1079" y="706" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">+ delete(int, boolean): void</text>
+<text x="1079" y="735" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">+ overdue(): List&lt;OverdueTask&gt;</text>
+<path d="M545 572H417" stroke="#213747" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M1065 507H1000V451H470V510H417" stroke="#213747" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<rect x="45" y="797" width="490" height="161" rx="0" fill="white" stroke="#446275" stroke-width="1.6"/>
+<rect x="45" y="797" width="490" height="43" rx="0" fill="#e2f4eb" stroke="#446275" stroke-width="1.6"/>
+<text x="290.0" y="826" fill="#173249" font-weight="700" font-size="20" text-anchor="middle" text-decoration="none">«interface» UserRepository</text>
+<path d="M45 849h490" stroke="#213747" stroke-width="2" fill="none"/>
+<text x="59" y="877" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">+ findByName(String): Optional&lt;User&gt;</text>
+<text x="59" y="906" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">+ nextId(): int</text>
+<text x="59" y="935" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">+ add(User): void</text>
+<rect x="562" y="797" width="893" height="161" rx="0" fill="white" stroke="#446275" stroke-width="1.6"/>
+<rect x="562" y="797" width="893" height="43" rx="0" fill="#e2f4eb" stroke="#446275" stroke-width="1.6"/>
+<text x="1008.5" y="826" fill="#173249" font-weight="700" font-size="20" text-anchor="middle" text-decoration="none">«interface» ListRepository</text>
+<path d="M562 849h893" stroke="#213747" stroke-width="2" fill="none"/>
+<text x="576" y="877" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">+ findByOwner(int): List&lt;TodoList&gt;            + findList(int, int): Optional&lt;TodoList&gt;</text>
+<text x="576" y="906" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">+ findByTask(int, int): Optional&lt;TodoList&gt;    + add(TodoList): void</text>
+<text x="576" y="935" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">+ nextListId(): int                + nextTaskId(): int                + remove(int): void</text>
+<path d="M230 729V797" stroke="#213747" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M750 671V797" stroke="#213747" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M1250 758V797" stroke="#213747" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<rect x="45" y="998" width="490" height="45" rx="0" fill="#e8f1f7" stroke="#446275" stroke-width="1.6"/>
+<rect x="562" y="998" width="893" height="45" rx="0" fill="#e8f1f7" stroke="#446275" stroke-width="1.6"/>
+<text x="290" y="1028" fill="#173249" font-weight="700" font-size="20" text-anchor="middle" text-decoration="none">InMemoryUserRepository</text>
+<text x="1008" y="1028" fill="#173249" font-weight="700" font-size="20" text-anchor="middle" text-decoration="none">InMemoryListRepository</text>
+<path d="M290 998V958" stroke="#213747" stroke-width="2" fill="none" marker-end="url(#implements)" stroke-dasharray="10 6"/>
+<path d="M1008 998V958" stroke="#213747" stroke-width="2" fill="none" marker-end="url(#implements)" stroke-dasharray="10 6"/>
+<text x="45" y="153" fill="#173249" font-weight="400" font-size="19" text-anchor="start" text-decoration="none">Main connects the CLI, services and repositories.</text>
+<text x="45" y="189" fill="#173249" font-weight="400" font-size="19" text-anchor="start" text-decoration="none">Each arrow points to a dependency.</text>
+<text x="1000" y="145" fill="#173249" font-weight="700" font-size="19" text-anchor="start" text-decoration="none">«record» TaskService.OverdueTask</text>
+<text x="1000" y="178" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">listName: String, task: Task</text>
+<text x="1000" y="226" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">RepositoryException extends IllegalStateException.</text>
+</svg>
