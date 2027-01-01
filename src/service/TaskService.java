@@ -51,4 +51,13 @@ public class TaskService {
         }
         task.edit(details);
     }
+
+    public void changeStatus(int id, TaskStatus status) {
+        get(id).changeStatus(status);
+    }
+
+    public void delete(int id, boolean confirmed) {
+        TodoList list = containing(id);
+        if (confirmed) list.removeTask(id);
+    }
 }
