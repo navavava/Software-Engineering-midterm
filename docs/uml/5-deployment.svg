@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1060" width="1500" height="1060" font-family="Arial, sans-serif" style="white-space:pre">
+<defs>
+<marker id="arrow" orient="auto" markerWidth="11" markerHeight="11" refX="10" refY="5"><path d="M1 1L10 5L1 9" stroke="#213747" fill="none"/></marker>
+<marker id="implements" orient="auto" markerWidth="14" markerHeight="14" refX="13" refY="6"><path d="M1 1L13 6L1 11Z" stroke="#213747" fill="white"/></marker>
+<marker id="diamond" orient="auto" markerWidth="16" markerHeight="12" refX="0" refY="5"><path d="M0 5L7 1L14 5L7 9Z" fill="#213747"/></marker>
+</defs><rect width="1500" height="1060" fill="white"/>
+<text x="46" y="57" fill="#173249" font-weight="700" font-size="33" text-anchor="start" text-decoration="none">Deployment diagram</text>
+<text x="1455" y="55" fill="#173249" font-weight="400" font-size="20" text-anchor="end" text-decoration="none">To-do list    /    UML 5</text>
+<path d="M45 86H1455" stroke="#213747" stroke-width="2" fill="none"/>
+<path d="M100 165l35 -28h1250v795l-35 28M1350 165l35 -28" stroke="#213747" stroke-width="2" fill="none"/>
+<rect x="100" y="165" width="1250" height="795" rx="0" fill="white" stroke="#446275" stroke-width="1.6"/>
+<text x="130" y="206" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">«device»</text>
+<text x="130" y="243" fill="#173249" font-weight="700" font-size="24" text-anchor="start" text-decoration="none">Local computer</text>
+<path d="M205 339l35 -28h1025v545l-35 28M1230 339l35 -28" stroke="#213747" stroke-width="2" fill="none"/>
+<rect x="205" y="339" width="1025" height="545" rx="0" fill="white" stroke="#446275" stroke-width="1.6"/>
+<text x="235" y="380" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">«execution environment»</text>
+<text x="235" y="417" fill="#173249" font-weight="700" font-size="24" text-anchor="start" text-decoration="none">JVM   /   Java 17 or newer</text>
+<rect x="314" y="510" width="800" height="258" rx="0" fill="#e8f1f7" stroke="#446275" stroke-width="1.6"/>
+<text x="714" y="557" fill="#173249" font-weight="400" font-size="20" text-anchor="middle" text-decoration="none">«artifact»</text>
+<text x="714" y="606" fill="#173249" font-weight="700" font-size="26" text-anchor="middle" text-decoration="none">Compiled Java classes in out/</text>
+<text x="714" y="660" fill="#173249" font-weight="400" font-size="19" text-anchor="middle" text-decoration="none">Main starts TodoCli and the services.</text>
+<text x="714" y="709" fill="#173249" font-weight="400" font-size="19" text-anchor="middle" text-decoration="none">Accounts, lists and tasks live in memory until the process exits.</text>
+</svg>

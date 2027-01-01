@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1060" width="1500" height="1060" font-family="Arial, sans-serif" style="white-space:pre">
+<defs>
+<marker id="arrow" orient="auto" markerWidth="11" markerHeight="11" refX="10" refY="5"><path d="M1 1L10 5L1 9" stroke="#213747" fill="none"/></marker>
+<marker id="implements" orient="auto" markerWidth="14" markerHeight="14" refX="13" refY="6"><path d="M1 1L13 6L1 11Z" stroke="#213747" fill="white"/></marker>
+<marker id="diamond" orient="auto" markerWidth="16" markerHeight="12" refX="0" refY="5"><path d="M0 5L7 1L14 5L7 9Z" fill="#213747"/></marker>
+</defs><rect width="1500" height="1060" fill="white"/>
+<text x="46" y="57" fill="#173249" font-weight="700" font-size="33" text-anchor="start" text-decoration="none">Class diagram    /    Domain</text>
+<text x="1455" y="55" fill="#173249" font-weight="400" font-size="20" text-anchor="end" text-decoration="none">To-do list    /    UML 1a</text>
+<path d="M45 86H1455" stroke="#213747" stroke-width="2" fill="none"/>
+<rect x="47" y="185" width="370" height="219" rx="0" fill="white" stroke="#446275" stroke-width="1.6"/>
+<rect x="47" y="185" width="370" height="43" rx="0" fill="#e8f1f7" stroke="#446275" stroke-width="1.6"/>
+<text x="232.0" y="214" fill="#173249" font-weight="700" font-size="20" text-anchor="middle" text-decoration="none">User</text>
+<text x="61" y="255" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">− id: int</text>
+<text x="61" y="284" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">− username: String</text>
+<text x="61" y="313" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">− passwordHash: PasswordHash</text>
+<path d="M47 324h370" stroke="#213747" stroke-width="2" fill="none"/>
+<text x="61" y="352" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">+ checkPassword(raw: String): boolean</text>
+<text x="61" y="381" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">+ owns(list: TodoList): boolean</text>
+<rect x="548" y="185" width="355" height="306" rx="0" fill="white" stroke="#446275" stroke-width="1.6"/>
+<rect x="548" y="185" width="355" height="43" rx="0" fill="#e8f1f7" stroke="#446275" stroke-width="1.6"/>
+<text x="725.5" y="214" fill="#173249" font-weight="700" font-size="20" text-anchor="middle" text-decoration="none">TodoList</text>
+<text x="562" y="255" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">− id: int</text>
+<text x="562" y="284" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">− ownerId: int</text>
+<text x="562" y="313" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">− name: String</text>
+<text x="562" y="342" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">− tasks: List&lt;Task&gt;</text>
+<path d="M548 353h355" stroke="#213747" stroke-width="2" fill="none"/>
+<text x="562" y="381" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">+ addTask(task: Task): void</text>
+<text x="562" y="410" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">+ removeTask(taskId: int): void</text>
+<text x="562" y="439" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">+ remainingCount(): int</text>
+<text x="562" y="468" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">+ isEmpty(): boolean</text>
+<rect x="1035" y="185" width="420" height="248" rx="0" fill="white" stroke="#446275" stroke-width="1.6"/>
+<rect x="1035" y="185" width="420" height="43" rx="0" fill="#e8f1f7" stroke="#446275" stroke-width="1.6"/>
+<text x="1245.0" y="214" fill="#173249" font-weight="700" font-size="20" text-anchor="middle" text-decoration="none">Task</text>
+<text x="1049" y="255" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">− id: int</text>
+<text x="1049" y="284" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">− details: TaskDetails</text>
+<text x="1049" y="313" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">− status: TaskStatus</text>
+<path d="M1035 324h420" stroke="#213747" stroke-width="2" fill="none"/>
+<text x="1049" y="352" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">+ edit(details: TaskDetails): void</text>
+<text x="1049" y="381" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">+ changeStatus(status: TaskStatus): void</text>
+<text x="1049" y="410" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">+ isOverdue(today: LocalDate): boolean</text>
+<path d="M417 300h131" stroke="#213747" stroke-width="2" fill="none"/>
+<text x="435" y="284" fill="#173249" font-weight="400" font-size="19" text-anchor="middle" text-decoration="none">1</text>
+<text x="524" y="284" fill="#173249" font-weight="400" font-size="19" text-anchor="middle" text-decoration="none">0..*</text>
+<text x="482" y="332" fill="#173249" font-weight="400" font-size="19" text-anchor="middle" text-decoration="none">owns</text>
+<path d="M903 300h131" stroke="#213747" stroke-width="2" fill="none" marker-start="url(#diamond)"/>
+<text x="921" y="284" fill="#173249" font-weight="400" font-size="19" text-anchor="middle" text-decoration="none">1</text>
+<text x="1010" y="284" fill="#173249" font-weight="400" font-size="19" text-anchor="middle" text-decoration="none">0..*</text>
+<text x="968" y="332" fill="#173249" font-weight="400" font-size="19" text-anchor="middle" text-decoration="none">contains</text>
+<rect x="47" y="625" width="370" height="161" rx="0" fill="white" stroke="#446275" stroke-width="1.6"/>
+<rect x="47" y="625" width="370" height="43" rx="0" fill="#e8f1f7" stroke="#446275" stroke-width="1.6"/>
+<text x="232.0" y="654" fill="#173249" font-weight="700" font-size="20" text-anchor="middle" text-decoration="none">PasswordHash</text>
+<text x="61" y="695" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">− salt: byte[]</text>
+<text x="61" y="724" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">− digest: byte[]</text>
+<path d="M47 735h370" stroke="#213747" stroke-width="2" fill="none"/>
+<text x="61" y="763" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">+ matches(raw: String): boolean</text>
+<rect x="548" y="625" width="355" height="110" rx="0" fill="white" stroke="#446275" stroke-width="1.6"/>
+<rect x="548" y="625" width="355" height="43" rx="0" fill="#e2f4eb" stroke="#446275" stroke-width="1.6"/>
+<text x="725.5" y="654" fill="#173249" font-weight="700" font-size="20" text-anchor="middle" text-decoration="none">«enum» TaskStatus</text>
+<text x="562" y="695" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">UNFINISHED</text>
+<text x="562" y="724" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">DONE</text>
+<rect x="1035" y="625" width="420" height="190" rx="0" fill="white" stroke="#446275" stroke-width="1.6"/>
+<rect x="1035" y="625" width="420" height="43" rx="0" fill="#e2f4eb" stroke="#446275" stroke-width="1.6"/>
+<text x="1245.0" y="654" fill="#173249" font-weight="700" font-size="20" text-anchor="middle" text-decoration="none">«record» TaskDetails</text>
+<text x="1049" y="695" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">title: String</text>
+<text x="1049" y="724" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">priority: Priority</text>
+<text x="1049" y="753" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">deadline: LocalDate [0..1]</text>
+<path d="M1035 764h420" stroke="#213747" stroke-width="2" fill="none"/>
+<text x="1049" y="792" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">+ hasDeadline(): boolean</text>
+<rect x="548" y="827" width="355" height="139" rx="0" fill="white" stroke="#446275" stroke-width="1.6"/>
+<rect x="548" y="827" width="355" height="43" rx="0" fill="#e2f4eb" stroke="#446275" stroke-width="1.6"/>
+<text x="725.5" y="856" fill="#173249" font-weight="700" font-size="20" text-anchor="middle" text-decoration="none">«enum» Priority</text>
+<text x="562" y="897" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">LOW</text>
+<text x="562" y="926" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">MEDIUM</text>
+<text x="562" y="955" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">HIGH</text>
+<path d="M232 404V625" stroke="#213747" stroke-width="2" fill="none" marker-start="url(#diamond)"/>
+<path d="M1245 433V625" stroke="#213747" stroke-width="2" fill="none" marker-start="url(#diamond)"/>
+<text x="248" y="432" fill="#173249" font-weight="400" font-size="19" text-anchor="middle" text-decoration="none">1</text>
+<text x="248" y="609" fill="#173249" font-weight="400" font-size="19" text-anchor="middle" text-decoration="none">1</text>
+<text x="1261" y="461" fill="#173249" font-weight="400" font-size="19" text-anchor="middle" text-decoration="none">1</text>
+<text x="1261" y="609" fill="#173249" font-weight="400" font-size="19" text-anchor="middle" text-decoration="none">1</text>
+<path d="M1100 433V550H725V625" stroke="#213747" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M1245 815V904H903" stroke="#213747" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="46" y="1024" fill="#173249" font-weight="400" font-size="18" text-anchor="start" text-decoration="none">Public getters and constructors are omitted.</text>
+</svg>

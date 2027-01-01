@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1060" width="1500" height="1060" font-family="Arial, sans-serif" style="white-space:pre">
+<defs>
+<marker id="arrow" orient="auto" markerWidth="11" markerHeight="11" refX="10" refY="5"><path d="M1 1L10 5L1 9" stroke="#213747" fill="none"/></marker>
+<marker id="implements" orient="auto" markerWidth="14" markerHeight="14" refX="13" refY="6"><path d="M1 1L13 6L1 11Z" stroke="#213747" fill="white"/></marker>
+<marker id="diamond" orient="auto" markerWidth="16" markerHeight="12" refX="0" refY="5"><path d="M0 5L7 1L14 5L7 9Z" fill="#213747"/></marker>
+</defs><rect width="1500" height="1060" fill="white"/>
+<text x="46" y="57" fill="#173249" font-weight="700" font-size="33" text-anchor="start" text-decoration="none">Activity diagram    /    Edit a task</text>
+<text x="1455" y="55" fill="#173249" font-weight="400" font-size="20" text-anchor="end" text-decoration="none">To-do list    /    UML 3</text>
+<path d="M45 86H1455" stroke="#213747" stroke-width="2" fill="none"/>
+<circle cx="497" cy="130" r="11" fill="#213747"/>
+<path d="M497 141V180" stroke="#213747" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<rect x="317.0" y="180.0" width="360" height="62" rx="16" fill="#e8f1f7" stroke="#446275" stroke-width="1.6"/>
+<text x="497" y="218" fill="#173249" font-weight="400" font-size="20" text-anchor="middle" text-decoration="none">Look up task for signed-in user</text>
+<path d="M497 242V288" stroke="#213747" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M347 341l150 -53l150 53l-150 53Z" stroke="#213747" stroke-width="2" fill="none"/>
+<text x="497" y="347" fill="#173249" font-weight="700" font-size="18" text-anchor="middle" text-decoration="none">Owned task found?</text>
+<path d="M647 341H940" stroke="#213747" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="750" y="325" fill="#173249" font-weight="400" font-size="19" text-anchor="middle" text-decoration="none">[no]</text>
+<rect x="940.0" y="310.0" width="400" height="62" rx="16" fill="#e8f1f7" stroke="#446275" stroke-width="1.6"/>
+<text x="1140" y="348" fill="#173249" font-weight="400" font-size="20" text-anchor="middle" text-decoration="none">Show «مورد یافت نشد»</text>
+<path d="M497 394v39" stroke="#213747" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="540" y="418" fill="#173249" font-weight="400" font-size="19" text-anchor="middle" text-decoration="none">[yes]</text>
+<path d="M497 539v39" stroke="#213747" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="540" y="563" fill="#173249" font-weight="400" font-size="19" text-anchor="middle" text-decoration="none">[yes]</text>
+<path d="M347 486l150 -53l150 53l-150 53Z" stroke="#213747" stroke-width="2" fill="none"/>
+<text x="497" y="492" fill="#173249" font-weight="700" font-size="18" text-anchor="middle" text-decoration="none">Unfinished?</text>
+<path d="M647 486H940" stroke="#213747" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="750" y="471" fill="#173249" font-weight="400" font-size="19" text-anchor="middle" text-decoration="none">[no]</text>
+<rect x="940.0" y="455.0" width="400" height="62" rx="16" fill="#e8f1f7" stroke="#446275" stroke-width="1.6"/>
+<text x="1140" y="493" fill="#173249" font-weight="400" font-size="20" text-anchor="middle" text-decoration="none">Ask user to reopen the task</text>
+<rect x="284.5" y="578.0" width="425" height="62" rx="16" fill="#e8f1f7" stroke="#446275" stroke-width="1.6"/>
+<text x="497" y="616" fill="#173249" font-weight="400" font-size="20" text-anchor="middle" text-decoration="none">Read and validate proposed changes</text>
+<path d="M497 640V687" stroke="#213747" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M347 740l150 -53l150 53l-150 53Z" stroke="#213747" stroke-width="2" fill="none"/>
+<text x="497" y="746" fill="#173249" font-weight="700" font-size="18" text-anchor="middle" text-decoration="none">All values valid?</text>
+<path d="M647 740H940" stroke="#213747" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="750" y="724" fill="#173249" font-weight="400" font-size="19" text-anchor="middle" text-decoration="none">[no]</text>
+<rect x="940.0" y="709.0" width="400" height="62" rx="16" fill="#e8f1f7" stroke="#446275" stroke-width="1.6"/>
+<text x="1140" y="747" fill="#173249" font-weight="400" font-size="20" text-anchor="middle" text-decoration="none">Show error and keep original details</text>
+<path d="M497 793V850" stroke="#213747" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="540" y="825" fill="#173249" font-weight="400" font-size="19" text-anchor="middle" text-decoration="none">[yes]</text>
+<rect x="317.0" y="850.0" width="360" height="62" rx="16" fill="#e8f1f7" stroke="#446275" stroke-width="1.6"/>
+<text x="497" y="888" fill="#173249" font-weight="400" font-size="20" text-anchor="middle" text-decoration="none">Replace task details once</text>
+<path d="M497 912V976" stroke="#213747" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<circle cx="497" cy="994" r="18" fill="white" stroke="#213747" stroke-width="2"/>
+<circle cx="497" cy="994" r="11" fill="#213747"/>
+<path d="M1340 341h55" stroke="#213747" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<circle cx="1413" cy="341" r="18" fill="white" stroke="#213747" stroke-width="2"/>
+<circle cx="1413" cy="341" r="11" fill="#213747"/>
+<path d="M1340 486h55" stroke="#213747" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<circle cx="1413" cy="486" r="18" fill="white" stroke="#213747" stroke-width="2"/>
+<circle cx="1413" cy="486" r="11" fill="#213747"/>
+<path d="M1340 740h55" stroke="#213747" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<circle cx="1413" cy="740" r="18" fill="white" stroke="#213747" stroke-width="2"/>
+<circle cx="1413" cy="740" r="11" fill="#213747"/>
+</svg>
